@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+ <title>Linkedin</title>
+    <link rel="stylesheet" href="bootstrap-5.3.8-dist/css/bootstrap.min.css">
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body >
+
+
+
+<!-- 
+   user image
+
+     -->
+
+    
+<!--  Navbar -->
+<nav class="navbar navbar-light bg-white shadow-sm px-4">
+  <span class="navbar-brand fw-bold text-primary">LinkedIn</span>
+
+  <input class="form-control w-25" placeholder="Search">
+
+  <div class="d-flex gap-4">
+    <span>Home</span>
+    <span>Network</span>
+    <span>Jobs</span>
+    <span>Messaging</span>
+        <div class="dropdown">
+      <img id="userImg"
+           src="https://via.placeholder.com/40"
+           class="rounded-circle dropdown-toggle"
+           width="40"
+           height="40"
+           style="cursor: pointer;"
+           data-bs-toggle="dropdown">
+
+      <ul class="dropdown-menu dropdown-menu-end">
+        <li>
+          <a class="dropdown-item" id="viewProfile">View Profile</a>
+        </li>
+        <li>
+          <a class="dropdown-item text-danger" id="logout">Logout</a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+
+
+<div class="container mt-4">
+  <div class="row">
+
+    <!-- LEFT SIDE -->
+    <div class="col-lg-8">
+
+      <div class="card-custom bg-white">
+
+        <!-- Cover -->
+        <div class="cover"></div>
+
+        <div class="p-3">
+
+          <!-- Profile -->
+          <div class="d-flex align-items-start">
+
+            <img src="images/profile.webp" class="profile-img">
+
+            <div class="ms-3 mt-3 w-100">
+
+              <div class="d-flex justify-content-between">
+                <h4>Amira Abdeltwab</h4>
+                <i class="bi bi-pencil"></i>
+              </div>
+
+              <p class="mb-1">
+                Junior Front-End Developer | React | JavaScript | Node.js | MongoDB | Web Applications | Articulate Storyline Developer
+              </p>
+
+              <p class="text-muted mb-1">
+                Al Minya, Egypt · <a href="#">Contact info</a>
+              </p>
+
+              <p class="text-primary">500+ connections</p>
+
+              <!-- Buttons -->
+              <div class="mt-2">
+                <button class="btn btn-primary btn-linkedin">Open to</button>
+                <button class="btn btn-outline-primary btn-linkedin">Add section</button>
+                <button class="btn btn-outline-primary btn-linkedin">Enhance profile</button>
+                <button class="btn btn-light btn-linkedin">...</button>
+              </div>
+
+              <!-- Open to work -->
+              <div class="open-box mt-3">
+                <strong>Open to work</strong><br>
+                Al Minya, Egypt | On-site · Hybrid · Remote<br>
+                <a href="#">Show details</a>
+              </div>
+
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+
+    <!-- RIGHT SIDE -->
+    <div class="col-lg-4">
+
+      <!-- Profile language -->
+      <div class="side-card mb-3">
+        <div class="d-flex justify-content-between">
+          <strong>Profile language</strong>
+          ✏️
+        </div>
+        <p class="mb-0 text-muted">English</p>
+      </div>
+
+      <!-- Public URL -->
+      <div class="side-card mb-3">
+        <div class="d-flex justify-content-between">
+          <strong>Public profile & URL</strong>
+          ✏️
+        </div>
+        <p class="mb-0 text-muted">www.linkedin.com/in/amira</p>
+      </div>
+
+      <!-- Viewers -->
+      <div class="side-card">
+        <strong>Who your viewers also viewed</strong>
+        <p class="text-muted small">Private to you</p>
+
+        <div class="d-flex align-items-center mt-2">
+          <img src="images/profile.webp" width="50" class="rounded-circle me-2">
+          <div>
+            <small>Someone at Kafr El-Sheikh University</small><br>
+            <button class="btn btn-outline-secondary btn-sm mt-1">View</button>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+</div>
+
+<!-- Icons -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+
+
+
+
+
+
+<script src="bootstrap-5.3.8-dist/js/bootstrap.min.js"></script>
+<script src="bootstrap-5.3.8-dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- <meta name="google-signin-client_id" content="221771465019-8u5vb3dlupt5sovm7git31cgar1inr21.apps.googleusercontent.com"> -->
+    <title>register</title>
+    <link rel="stylesheet" href="bootstrap-5.3.8-dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="bg-light">
+
+<div class="container d-flex justify-content-center align-items-center vh-100">
+    <div class="card p-4 shadow" style="max-width: 500px; width:100%;">
+        <form action="">
+           <!-- Logo -->
+        <img class="img-fluid w-25" src="images/linkedin.png">
+
+        <!-- Description -->
+        <h5 class="mb-4 text-center">
+            Make the most of your professional life
+        </h5>
+         <div id="googleSection">   
+
+        <!-- Name -->
+        <div class="mb-3">
+            <input type="text" class="form-control" placeholder="name" id="name" required>
+        </div>
+
+        <!-- Email -->
+        <div class="mb-3">
+            <input type="email" class="form-control" placeholder="E-mail" id="email" required>
+        </div>
+
+        <!-- Password -->
+        <div class="mb-3">
+            <input id="password" type="password" class="form-control" placeholder="Password(6 characters minimum)" required >
+        </div>
+
+          <!-- Forgot password -->  
+        <div class="mb-3 linkedin-links">
+            <p>By clicking Agree & Join or Continue, you agree to the LinkedIn 
+                 <a href="https://www.linkedin.com/legal/user-agreement-summary" target="_blank">User Agreement</a> ,
+                 <a href="https://www.linkedin.com/legal/privacy-policy" target="_blank">Privacy Policy</a>,and 
+                 <a href="https://www.linkedin.com/legal/cookie-policy" target="_blank">Cookie Policy</a>
+            </p>
+        </div>
+
+        <!-- Button -->
+        <button class="btn btn-primary rounded-4 w-100 mb-3" onclick="registerToLinkedIn()">Agree & Join</button>
+
+        <p class="mb-3 text-center">Or</p>
+
+         <!--Google Button -->
+
+          <div id="g_id_onload"data-client_id="111968034704-c7qjpgb4rbmamlpvon9triv3npleisq0.apps.googleusercontent.com"
+            data-callback="handleCredentialResponse">
+          </div>
+          <div class="g_id_signin" data-type="standard"></div>
+         </div>
+
+
+        <!-- Register -->
+        <div class="text-center">
+            <span>Already on LinkedIn</span>
+            <a href="login.html" class="text-decoration-none"> Login</a>
+        </div>
+        </form>       
+    </div>
+</div>
+
+
+
+
+  
+  
+
+ <!-- <script src="https://apis.google.com/js/platform.js" async defer></script> -->
+  <script src="https://accounts.google.com/gsi/client" async defer></script>
+  <script src="bootstrap-5.3.8-dist/js/bootstrap.min.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>

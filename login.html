@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+    <link rel="stylesheet" href="bootstrap-5.3.8-dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="bg-light">
+
+<div class="container d-flex justify-content-center align-items-center vh-100">
+    <div class="card p-4 shadow" style="max-width: 400px; width:100%;">
+        
+        <!-- Logo -->
+        <img class="img-fluid w-50 " src="images/linkedin.png">
+     <form >
+      <!-- Welcome -->
+        <h1 class="mb-3">Sign in</h1>
+
+        <!-- Description -->
+        <p class="mb-4">
+            Stay updated on your professional world
+        </p>
+
+        <!-- Email -->
+        <div class="mb-3">
+            <input type="email" class="form-control" placeholder="Email" id="email">
+        </div>
+
+        <!-- Password -->
+        <div class="mb-3">
+            <input type="password" class="form-control" placeholder="Password" id="password">
+        </div>
+
+          <!-- Forgot password -->
+        <div class="mb-3">
+            <a href="#" class="text-decoration-none">Forgot password?</a>
+        </div>
+
+        <!-- Button -->
+        <button class="btn btn-primary w-100 mb-3" onclick="login()"  type="button">Sign in</button>
+      
+
+        <!-- Register -->
+        <div class="text-center">
+            <span>New to Linkedin?</span>
+            <a href="sign.html" class="text-decoration-none"> Join now</a>
+        </div>
+     </form>    
+    </div>
+</div>
+
+
+
+
+  
+  
+
+
+  <script src="bootstrap-5.3.8-dist/js/bootstrap.min.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
